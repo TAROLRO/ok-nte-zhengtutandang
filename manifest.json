@@ -1,0 +1,9 @@
+{
+  "file_name": "nte-zhengtutandang",
+  "script_name": "征途坦荡·空炮积分（限时任务）",
+  "version": "1.0.0",
+  "tasks": [
+    ["zhengtutandang_task", "ZhengTuTanDangTask"]
+  ],
+  "custom_tabs": []
+}
