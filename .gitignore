@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+*.log
+.DS_Store
+Thumbs.db
+.venv/
+configs/
+logs/
+screenshots/
+ok_import/
+ok_tasks/
+AGENTS.md
+agent.md
+agents.md
+test_*.py
+tests/
